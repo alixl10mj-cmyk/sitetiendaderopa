@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Ángela - Moda Femenina</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            background-color: #d62828;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f77f00;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #003049;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Moda Femenina - Proyecto de moda Ángela</h1>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Productos</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Imagen del Producto</h2>
+        <!-- Imagen local del vestido -->
+        <img src="vestido.png" alt="Vestido rojo elegante">
+        <p>Este es un modelo de vestido elegante que forma parte del catálogo de Ángela.</p>
+    </section>
+
+    <section>
+        <h2>Video de Moda</h2>
+        <p>Video relacionado con tendencias de moda:</p>
+
+
+        <iframe 
+            width="360" 
+            height="215"
+            src="https://www.youtube.com/embed/aXj5YhGZk9I"
+            title="Desfile de moda Dior"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+</main>
+
+<footer>
+    <p>Proyecto Web - Desarrollo de moda Ángela</p>
+</footer>
+
+</body>
+</html>
